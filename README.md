@@ -2,6 +2,9 @@
 
 OiCoi-klantkopie van de agency starter-template: Basis 0 (Figma tokens & content) + 3 varianten (Statisch/SSG, WordPress/CrocoBuilder, Framework) — altijd maximaal 1 variant live. De oude OiCoi-content en het OiCoi-palet zijn overgenomen uit de eerste klantkopie `oicoi-4layers`; deze repo voegt daar de Astro-variant (C2, `variant-c-astro/`) direct aan toe (zie `CHANGELOG.md`, 3-12-2026).
 
+![Preview](preview.png)
+
+
 ## Herkomst
 - Klantkopie van `agency-starter-4layers` (template-main 741d7b7, 30-11-2026, incl. t/m Ronde 22), aangemaakt door Vibe in opdracht van Ben TurnOK, volledig via GitHub API.
 - Bron van de content: `BBsSolutions-Hosting-FreemiumApps/oicoi-4layers` (read-only gebruikt): de Basis 0-content (`basis-0/content/pages.json`, vijf pagina's met de sectietypes hero, highlights, page-header en contact-block) en het donkere studio-palet in `basis-0/tokens/tokens.json` zijn 1-op-1 overgenomen; `tokens.css` is met de actuele repo-generator opnieuw gegenereerd (tokens.json is de enige bron).
